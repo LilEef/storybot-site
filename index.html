@@ -1,37 +1,66 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nightfall Studio Stories</title>
-<style>
-  body { font-family: system-ui, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-  .box { background: #f2f7f2; border: 1px solid #b9d8b9; padding: 16px; border-radius: 8px; }
-  code { background: #eee; padding: 2px 4px; border-radius: 4px; word-break: break-all; }
-</style>
+<meta name="description" content="Nightfall Studio Stories: narrated horror and drama story videos from Nightfall Studio, posted to our own TikTok channels.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<h1>Nightfall Studio Stories</h1>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="img/icon-512.png" alt="Nightfall Studio Stories icon">Nightfall Studio Stories</a>
+  <nav><a href="index.html" class=on>Home</a><a href="how-it-works.html">How it works</a><a href="channels.html">Our channels</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main class="wrap">
 
-<div id="login" class="box" hidden>
-  <strong>TikTok login received.</strong> Copy the full address from your browser's address bar
-  and paste it into the terminal window that asked for it. You can close this tab afterward.
+<div id="login" class="notice" hidden>
+  <strong>TikTok login received.</strong> Copy the full address from your browser's address bar and paste it
+  into the StoryBot window that asked for it. You can close this tab afterward.
+</div>
+<div class="hero">
+  <div>
+    <h1>Stories worth staying up for.</h1>
+    <p>Nightfall Studio makes narrated horror and drama story videos for TikTok. Nightfall Studio Stories is the studio's
+    own publishing tool: it turns our stories into finished videos and posts them to our TikTok channels.</p>
+    <a class="btn" href="channels.html">Watch our channels</a>
+    <a class="btn ghost" href="how-it-works.html">How it works</a>
+  </div>
+  <img src="img/app-icon.png" alt="Nightfall Studio Stories app icon: a crescent moon over a pine forest">
 </div>
 
-<p>Nightfall Studio Stories is a personal publishing tool used by its owner to schedule and post their own
-narrated story videos to their own TikTok accounts, and to view how those videos perform.</p>
+<section>
+  <h2>What Nightfall Studio Stories does</h2>
+  <div class="grid">
+    <div class="card"><h3>Story to video</h3><p>Turns a story into narrated, captioned vertical videos, split into parts that each run past one minute.</p></div>
+    <div class="card"><h3>Writers credited</h3><p>Stories from community writers carry the writer's name and where it was first posted, on screen and in the caption.</p></div>
+    <div class="card"><h3>Posting to TikTok</h3><p>Posts finished videos to our own TikTok accounts through TikTok's official Content Posting API, with the creator choosing the privacy and interaction settings for each post.</p></div>
+    <div class="card"><h3>Honest labels</h3><p>AI-assisted videos are marked with TikTok's AI-generated content label, and promotional content uses TikTok's disclosure settings.</p></div>
+  </div>
+</section>
 
-<h2>What it does</h2>
-<ul>
-  <li>Uploads finished videos the owner produced to the owner's TikTok accounts on a schedule.</li>
-  <li>Labels AI-generated content using TikTok's AI-generated content setting.</li>
-  <li>Reads view, like and comment counts for the owner's own videos to see which stories perform best.</li>
-</ul>
-<p>It is not offered to the public, and it does not access anyone else's account.</p>
+<section>
+  <h2>Two channels, one studio</h2>
+  <div class="grid">
+    <div class="card"><h3>Horror</h3><p>Creepy encounters, things in the woods and late-night stories, told in parts. <a href="https://www.tiktok.com/@hauntings12" rel="noopener">@hauntings12</a></p></div>
+    <div class="card"><h3>Drama</h3><p>Family feuds, relationships and workplace stories with a twist. <a href="https://www.tiktok.com/@dr4ma.st0ries" rel="noopener">@dr4ma.st0ries</a></p></div>
+  </div>
+</section>
 
-<p><a href="terms.html">Terms of Service</a> &middot; <a href="privacy.html">Privacy Policy</a></p>
-<p>Contact: nightfallstudios.contact@proton.me</p>
+<section>
+  <h2>Who it's for</h2>
+  <p class="muted">Nightfall Studio Stories is used by Nightfall Studio for its own TikTok accounts. It isn't a public sign-up service,
+  and it never accesses accounts that aren't ours. Questions? <a href="contact.html">Contact us</a>.</p>
+</section>
 
+</main>
+<footer><div class="wrap cols">
+  <div>&copy; 2026 Nightfall Studio &middot; Nightfall Studio Stories</div>
+  <div><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a><a href="contact.html">Contact</a></div>
+</div></footer>
 <script>
   if (new URLSearchParams(location.search).has("code")) document.getElementById("login").hidden = false;
 </script>
